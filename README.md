@@ -35,22 +35,6 @@ The system trains multiple machine learning models on historical campaign data, 
 
 ---
 
-## Project Structure
-
-
-.
-├── main.py # Train, evaluate, and save model
-├── customer_contact_predictor.py # Load model and predict on new data
-├── random_dataset_generator.py # Generate synthetic datasets
-├── model_*.pkl # Saved trained models
-├── README.md
-└── data/
-├── 3625_assign2_data_train.csv
-└── new_customers.csv
-
-
----
-
 ## Machine Learning Workflow
 
 ### 1. Model Training (`main.py`)
